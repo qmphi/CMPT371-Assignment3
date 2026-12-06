@@ -1,4 +1,4 @@
-# Names: Quan Phi (301542412), Oliver Dunkel (301561963), Man Chung Lam (301661461)
+# Names: MAN CHUNG LAM (301661461), Quan Phi (301542412), Oliver Dunkel (301561963)
 """The sending half of the protocol: Go-Back-N and Selective Repeat.
 
 Stop-and-wait is Go-Back-N with a window of one, so build task 1 in a way that

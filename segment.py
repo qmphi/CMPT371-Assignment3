@@ -1,4 +1,4 @@
-# Names: Quan Phi (301542412), Oliver Dunkel (301561963), Man Chung Lam (301661461)
+# Names: MAN CHUNG LAM (301661461), Quan Phi (301542412), Oliver Dunkel (301561963)
 """The segment format, the checksum, the sequence space, and the shared buffer.
 
 Both of your programs import this module, which is why the seed lives here: it

@@ -1,4 +1,4 @@
-# Names: Quan Phi (301542412), Oliver Dunkel (301561963), Man Chung Lam (301661461)
+# Names: MAN CHUNG LAM (301661461), Quan Phi (301542412), Oliver Dunkel (301561963)
 """The receiving half of the protocol: Go-Back-N and Selective Repeat.
 
 Go-Back-N keeps a receive window of one and buffers nothing. Selective Repeat
