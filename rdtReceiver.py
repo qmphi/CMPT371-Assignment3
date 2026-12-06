@@ -1,4 +1,4 @@
-# Names: MEMBER ONE (300000001), MEMBER TWO (300000002), MEMBER THREE (300000003)
+# Names: MAN CHUNG LAM (301661461), MEMBER TWO (300000002), MEMBER THREE (300000003)
 """The receiving half of the protocol: Go-Back-N and Selective Repeat.
 
 Go-Back-N keeps a receive window of one and buffers nothing. Selective Repeat
