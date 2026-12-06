@@ -1,4 +1,4 @@
-# Names: MEMBER ONE (300000001), MEMBER TWO (300000002), MEMBER THREE (300000003)
+# Names: MAN CHUNG LAM (301661461), MEMBER TWO (300000002), MEMBER THREE (300000003)
 """The segment format, the checksum, the sequence space, and the shared buffer.
 
 Both of your programs import this module, which is why the seed lives here: it
