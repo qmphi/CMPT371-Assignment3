@@ -1,4 +1,4 @@
-# Names: MEMBER ONE (300000001), MEMBER TWO (300000002), MEMBER THREE (300000003)
+# Names: Quan Phi (301542412), Oliver Dunkel (301561963), Man Chung Lam (301661461)
 """The sending half of the protocol: Go-Back-N and Selective Repeat.
 
 Stop-and-wait is Go-Back-N with a window of one, so build task 1 in a way that
@@ -197,7 +197,9 @@ class Sender:
                 data = self.sock.recv(65535)
             except socket.timeout:
                 data = None
-            except OSError:
+            except OSError as exc:
+                if not self.stopping.is_set():
+                    self._fail("socket receive failed: %s" % exc)
                 break
             if data:
                 self._onDatagram(data)

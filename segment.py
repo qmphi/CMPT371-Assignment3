@@ -1,4 +1,4 @@
-# Names: MEMBER ONE (300000001), MEMBER TWO (300000002), MEMBER THREE (300000003)
+# Names: Quan Phi (301542412), Oliver Dunkel (301561963), Man Chung Lam (301661461)
 """The segment format, the checksum, the sequence space, and the shared buffer.
 
 Both of your programs import this module, which is why the seed lives here: it
@@ -21,7 +21,7 @@ import config
 # Set this to your Canvas group number before you run anything else. It is the
 # seed for every run you report, and channel.py reads it from this file, so the
 # three programs can never disagree about it.
-SEED = 1
+SEED = 18
 
 HEADER = "!IIBxHHH"  # seqNum, ackNum, flags, pad, checksum, rcvWin, length
 HEADER_LEN = struct.calcsize(HEADER)
